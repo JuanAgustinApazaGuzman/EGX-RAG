@@ -116,7 +116,7 @@ jsonschema==4.24.0
     # via mcp
 jsonschema-specifications==2025.4.1
     # via jsonschema
-marshmallow==4.0.0
+marshmallow==4.0.1
     # via environs
 mcp==1.11.0
     # via openai-agents
